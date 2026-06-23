@@ -1,0 +1,15 @@
+streamlit
+langchain
+langchain-google-genai
+google-generativeai
+faiss-cpu
+assemblyai
+pypdf
+python-docx
+python-dotenv
+fastapi
+uvicorn[standard]
+python-multipart
+pika
+redis
+requests

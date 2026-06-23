@@ -1,0 +1,22 @@
+# Environment variables - NEVER commit API keys
+.env
+
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# Database files (local dev data, not needed in repo)
+filechatter.db
+
+# Uploaded files (local test uploads, not needed in repo)
+uploaded_files/
+
+# IDE
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
